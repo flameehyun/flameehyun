@@ -37,3 +37,10 @@
   <a href="https://github.com/flameehyun/pds-diary-auth"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-pds-diary-auth.svg"><img src="./assets/light/card-pds-diary-auth.svg" width="49%" alt="pds-diary-auth"></picture></a>
   <a href="https://github.com/flameehyun/filmcut-plus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/card-filmcut-plus.svg"><img src="./assets/light/card-filmcut-plus.svg" width="49%" alt="filmcut-plus"></picture></a>
 </p>
+
+<h3><img src="./assets/spark.svg" height="16" alt=""/>&nbsp;GitHub 기록</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/forest-dark.svg">
+  <img src="./assets/forest-light.svg" width="100%" alt="GitHub 기여 기록을 나무로 그린 숲. 매일 자동으로 새로 그려져요">
+</picture>

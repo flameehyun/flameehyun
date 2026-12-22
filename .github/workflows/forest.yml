@@ -1,0 +1,36 @@
+name: 숲 새로 그리기
+
+on:
+  schedule:
+    - cron: "0 15 * * *" # 매일 한국 시간 자정
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/forest.mjs, .github/workflows/forest.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forest
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 숲 그리기
+        run: node scripts/forest.mjs "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: 바뀐 그림 올리기
+        run: |
+          git add assets/forest-light.svg assets/forest-dark.svg
+          if git diff --cached --quiet; then echo "바뀐 게 없어요"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "숲 새로 그리기"
+          git push
