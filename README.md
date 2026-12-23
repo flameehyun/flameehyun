@@ -1,7 +1,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/header.svg"><img src="./assets/light/header.svg" width="100%" alt="김수현_flameehyun · 보안 솔루션 엔지니어를 목표로 공부하고 있어요"></picture>
 
 <p>
-  <a href="https://velog.io/@flameehyun"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" alt="Velog"/></a>
+  <a href="https://velog.io/@flamee__hyun/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" alt="Velog"/></a>
   <a href="https://github.com/flameehyun"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
